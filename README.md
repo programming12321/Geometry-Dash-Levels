@@ -7,11 +7,12 @@ A collection of custom levels and projects for **Geometry Dash**.
 | File | Description |
 |---|---|
 | `Stereo Madness.wfp` | Stereo Madness level project |
+| `Back on Track.wfp` | Back on Track level project |
 
 ## 🎮 Levels
 
 ### Stereo Madness
-A level project based on the classic Geometry Dash level, Stereo Madness.
+A level project based on the two classic Geometry Dash levels, Stereo Madness and Back on Track.
 
 ## 📥 Download
 
