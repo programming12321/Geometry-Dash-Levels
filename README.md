@@ -8,11 +8,12 @@ A collection of custom levels and projects for **Geometry Dash**.
 |---|---|
 | `Stereo Madness.wfp` | Stereo Madness level project |
 | `Back on Track.wfp` | Back on Track level project |
+| `Polargeist.wfp` | Polargeist level project |
 
 ## 🎮 Levels
 
-### Stereo Madness
-A level project based on the two classic Geometry Dash levels, Stereo Madness and Back on Track.
+### Finished Levels
+A level project based on the three classic Geometry Dash levels, Stereo Madness, Back on Track and Polargeist.
 
 ## 📥 Download
 
